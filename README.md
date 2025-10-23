@@ -1,0 +1,2 @@
+# nnut
+Zig + Neural network
